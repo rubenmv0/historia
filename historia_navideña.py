@@ -10,4 +10,4 @@ if decision == "mirar":
     print("Bien. Que duermas bien")
 else:
   print("Ok, buenas noches")
-print("FIN DE LA HISTORIA")
+print("FIN DE LA HISTORIA! MERRY XMAS -> mejor decoración: DAW1")
